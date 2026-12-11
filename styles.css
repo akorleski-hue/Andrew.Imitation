@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 2rem;
+  color: #222;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 1. Penguins: Oval frame, thin border, warm sepia tint */
+.penguins {
+  width: 450px;
+  max-width: 100%;
+  border-radius: 50%;
+  border: 1px solid #333;
+  filter: sepia(35%) brightness(105%);
+}
+
+/* 2. Football Field: Grayscale filter + tic-tac-toe border-image */
+.football {
+  width: 460px;
+  max-width: 100%;
+  filter: grayscale(100%);
+  border: 50px solid transparent;
+  border-image-source: url("images/tic-tac-toe.png");
+  border-image-slice: 33%;
+  border-image-repeat: round;
+}
+
+/* 3. Dinosaur: Hue shift to blue + contoured drop-shadow */
+.dinosaur {
+  width: 380px;
+  max-width: 100%;
+  filter: hue-rotate(155deg) saturate(140%) drop-shadow(12px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+/* 4. Seagull: Diagonal blue-to-white gradient background + bottom box shadow */
+.seagull-box {
+  width: 460px;
+  max-width: 100%;
+  background: linear-gradient(135deg, #8c8cff 0%, #c8c8ff 50%, #ffffff 100%);
+  box-shadow: 0 12px 14px -4px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.seagull {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 5. Butterfly: Leaf-shaped corners + color inversion */
+.butterfly {
+  width: 440px;
+  max-width: 100%;
+  border-radius: 140px 0 140px 0;
+  filter: invert(100%) saturate(130%);
+}
+
+/* 6. Stage: Blurred background + centered white text with shadow */
+.stage-box {
+  position: relative;
+  width: 400px;
+  max-width: 100%;
+  display: inline-block;
+}
+
+.stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: blur(5px);
+}
+
+.stage-text {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  font-size: 3.1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.85);
+  pointer-events: none;
+}
