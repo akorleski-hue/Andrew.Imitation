@@ -4,7 +4,118 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Imitation Assignment</title>
-  <link rel="stylesheet" href="styles.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 2rem;
+      color: #222;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 3rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* 1. Penguins */
+    .penguins {
+      width: 450px;
+      max-width: 100%;
+      border-radius: 50%;
+      border: 1px solid #333;
+      filter: sepia(35%) brightness(105%);
+    }
+
+    /* 2. Football Field + Tic-Tac-Toe Border */
+    .football {
+      width: 460px;
+      max-width: 100%;
+      filter: grayscale(100%);
+      border: 50px solid transparent;
+      border-image-source: url("tic-tac-toe.png");
+      border-image-slice: 33%;
+      border-image-repeat: round;
+    }
+
+    /* 3. Dinosaur */
+    .dinosaur {
+      width: 380px;
+      max-width: 100%;
+      filter: hue-rotate(155deg) saturate(140%) drop-shadow(12px 6px 8px rgba(0, 0, 0, 0.75));
+    }
+
+    /* 4. Seagull */
+    .seagull-box {
+      width: 460px;
+      max-width: 100%;
+      background: linear-gradient(135deg, #8c8cff 0%, #c8c8ff 50%, #ffffff 100%);
+      box-shadow: 0 12px 14px -4px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    .seagull {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* 5. Butterfly */
+    .butterfly {
+      width: 440px;
+      max-width: 100%;
+      border-radius: 140px 0 140px 0;
+      filter: invert(100%) saturate(130%);
+    }
+
+    /* 6. Theater Stage */
+    .stage-box {
+      position: relative;
+      width: 400px;
+      max-width: 100%;
+      display: inline-block;
+    }
+
+    .stage {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: blur(5px);
+    }
+
+    .stage-text {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #ffffff;
+      font-size: 3.1rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.85);
+      pointer-events: none;
+    }
+  </style>
 </head>
 <body>
   <h1>The Imitation Assignment</h1>
@@ -12,35 +123,35 @@
   <main class="gallery">
     <!-- 1. Penguins -->
     <section class="card">
-      <img src="images/penguins.jpg" alt="Penguins" class="penguins">
+      <img src="penguins.jpg" alt="Penguins" class="penguins">
     </section>
 
     <!-- 2. Football Field + Tic-Tac-Toe -->
     <section class="card">
-      <img src="images/football_field.jpg" alt="Football Field" class="football">
+      <img src="football_field.jpg" alt="Football Field" class="football">
     </section>
 
     <!-- 3. Dinosaur -->
     <section class="card">
-      <img src="images/dinosaur.png" alt="Blue Dinosaur" class="dinosaur">
+      <img src="dinosaur.png" alt="Blue Dinosaur" class="dinosaur">
     </section>
 
     <!-- 4. Seagull -->
     <section class="card">
       <div class="seagull-box">
-        <img src="images/seagull.png" alt="Flying Seagull" class="seagull">
+        <img src="seagull.png" alt="Flying Seagull" class="seagull">
       </div>
     </section>
 
     <!-- 5. Butterfly -->
     <section class="card">
-      <img src="images/butterfly.jpg" alt="Blue Butterfly" class="butterfly">
+      <img src="butterfly.jpg" alt="Blue Butterfly" class="butterfly">
     </section>
 
     <!-- 6. Theater Stage -->
     <section class="card">
       <div class="stage-box">
-        <img src="images/theater_stage.jpg" alt="Theater Stage" class="stage">
+        <img src="theater_stage.jpg" alt="Theater Stage" class="stage">
         <span class="stage-text">Presenting</span>
       </div>
     </section>
